@@ -1,0 +1,21 @@
+{
+  "stage_slug": "reverse-engineering",
+  "selections": [
+    {
+      "candidate_id": "c2",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Cobrir com a guarda de publicação o caminho canônico `handleReport` → `handleApprove` → `handleCompleteWorkflow` e impedir bypasses terminais por `handleFinalize` ou `handleSet`",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c6",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Executar push, criação de Pull Request e confirmação de SHA em protocolo idempotente fora do lock de `handleCompleteWorkflow`, produzindo evidência antes da mutação terminal atômica",
+      "source": "orchestrator"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "stage_slug": "requirements-analysis",
+  "selections": [
+    {
+      "candidate_id": "c2",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Para publicação Codex, usar a branch default do GitHub como base e alvo, abrir PR pronto para revisão, vincular a aprovação a um snapshot imutável, não permitir bypass de segredos, reutilizar somente uma identidade exata e registrar duração humana e verificável.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c3",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Congelar a duração no preview de publicação, materializar conteúdo local commitado e não commitado como delta sobre a árvore default remota e tratar handleCompleteWorkflow como a mutação terminal interna compartilhada.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c9",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Forbidden",
+      "text": "Nunca publicar silenciosamente repositórios aninhados, submódulos sujos, objetos LFS ausentes, binários ou blobs grandes que o scanner não consiga validar; bloquear a publicação no MVP.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c10",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Escanear segredos somente nos blobs adicionados ou modificados pelo delta publicado; segredos antigos e inalterados na branch default ficam fora desta feature.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c11",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Forbidden",
+      "text": "Nunca criar commit vazio ou Pull Request sem diferenças para satisfazer a publicação; sem delta ou tentativa anterior exatamente reutilizável, manter o workflow Running.",
+      "source": "orchestrator"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "stage_slug": "market-research",
+  "selections": [
+    {
+      "candidate_id": "c2",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Reutilizar o GitHub MCP já disponível como integração remota oficial do fluxo Codex",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c5",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Way of Working",
+      "text": "Adotar modelo híbrido de publicação: Git preserva staging, commit e push locais; o GitHub MCP executa o Pull Request e confirma o SHA remoto",
+      "source": "orchestrator"
+    }
+  ]
+}

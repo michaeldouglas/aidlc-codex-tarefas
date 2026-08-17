@@ -1,0 +1,53 @@
+{
+  "stage_slug": "application-design",
+  "selections": [
+    {
+      "candidate_id": "c3",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Estruturar a publicação obrigatória com domínio puro e portas/adaptadores, recibos MCP normalizados pela proveniência do host Codex, diretiva tipada publish-workflow, índice Git alternativo, evidência JSON por intent e ativação explícita por ambiente Codex.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c5",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Em workspace sem repositório Git, persistir NotApplicableEvidence em verified-evidence.json durante a classificação e revalidá-la sob o lock terminal antes de concluir o workflow.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c8",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "A aprovação do último estágio conclui apenas o estágio; a transição do workflow para Completed deve passar obrigatoriamente pelos checkpoints de publicação e comprovação no GitHub.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c9",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Way of Working",
+      "text": "Usar índice Git alternativo e commit-tree para preservar a branch e o índice atuais enquanto se materializa deterministicamente o delta sobre a branch default remota.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c10",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Tratar a evidência MCP como confiança operacional local entre conta do sistema operacional, host Codex, connector, hooks, framework e Git, sem alegar atestação criptográfica baseada em hardware.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c11",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Recalcular os fatos Git locais sob o lock terminal e executar fetch, push e operações MCP fora desse lock, preservando atomicidade sem prender operações remotas demoradas.",
+      "source": "orchestrator"
+    }
+  ]
+}

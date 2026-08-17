@@ -1,0 +1,21 @@
+{
+  "stage_slug": "feasibility",
+  "selections": [
+    {
+      "candidate_id": "c2",
+      "type": "learning",
+      "scope": "team",
+      "heading": "Way of Working",
+      "text": "Padronizar branches de publicação como `feature/<nome-da-feature>`, derivadas da feature do intent e exibidas na revisão pré-commit",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c3",
+      "type": "learning",
+      "scope": "team",
+      "heading": "Way of Working",
+      "text": "Permitir atualização criteriosa do `.gitignore` somente quando a mudança for incluída na revisão pré-commit",
+      "source": "orchestrator"
+    }
+  ]
+}

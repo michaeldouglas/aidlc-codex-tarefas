@@ -1,0 +1,29 @@
+{
+  "stage_slug": "intent-capture",
+  "selections": [
+    {
+      "candidate_id": "c1",
+      "type": "learning",
+      "scope": "team",
+      "heading": "Deployment",
+      "text": "Tratar publicação como condição universal de conclusão; todo workflow em repositório Git deve publicar em branch remota e abrir Pull Request antes de alcançar Completed",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c2",
+      "type": "learning",
+      "scope": "team",
+      "heading": "Way of Working",
+      "text": "Medir a duração como tempo corrido desde o início do intent e registrar no commit quanto tempo foi necessário para concluir a tarefa ou projeto",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c3",
+      "type": "learning",
+      "scope": "team",
+      "heading": "Way of Working",
+      "text": "Publicar todas as alterações modificadas no repositório após revisão prévia, exibindo remote, branch, lista de arquivos e mensagem antes do commit",
+      "source": "orchestrator"
+    }
+  ]
+}

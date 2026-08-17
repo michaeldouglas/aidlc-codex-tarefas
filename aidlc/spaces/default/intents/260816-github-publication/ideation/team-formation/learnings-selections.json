@@ -1,0 +1,21 @@
+{
+  "stage_slug": "team-formation",
+  "selections": [
+    {
+      "candidate_id": "c2",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Way of Working",
+      "text": "Quando não houver equipe humana nomeada, estruturar a execução como um mob virtual orientado por papéis, mantendo o usuário como sponsor e aprovador e os agentes como executores por especialidade",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c5",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Way of Working",
+      "text": "Envolver apoio externo somente diante de um bloqueio real de autoridade, permissão ou integração, sem reservar capacidade de terceiros antecipadamente",
+      "source": "orchestrator"
+    }
+  ]
+}

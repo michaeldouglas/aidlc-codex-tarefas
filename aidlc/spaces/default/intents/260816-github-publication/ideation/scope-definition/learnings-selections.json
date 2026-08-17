@@ -1,0 +1,13 @@
+{
+  "stage_slug": "scope-definition",
+  "selections": [
+    {
+      "candidate_id": "c2",
+      "type": "learning",
+      "scope": "team",
+      "heading": "Deployment",
+      "text": "Aplicar o gate obrigatório de publicação somente no fechamento total do workflow, cobrindo todos os escopos Codex quando o workspace for um repositório Git",
+      "source": "orchestrator"
+    }
+  ]
+}

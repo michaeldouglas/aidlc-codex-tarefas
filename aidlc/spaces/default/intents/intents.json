@@ -1,0 +1,16 @@
+[
+  {
+    "uuid": "01a005ef-c31b-786a-996d-f21d31e14cca",
+    "slug": "poc",
+    "dirName": "260815-poc",
+    "scope": "poc",
+    "status": "complete"
+  },
+  {
+    "uuid": "01a00bfa-012a-7ebe-b4b0-68e392b5ea5d",
+    "slug": "github-publication",
+    "dirName": "260816-github-publication",
+    "scope": "feature",
+    "status": "in-flight"
+  }
+]

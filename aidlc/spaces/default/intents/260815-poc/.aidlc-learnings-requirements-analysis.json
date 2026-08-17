@@ -1,0 +1,13 @@
+{
+  "stage_slug": "requirements-analysis",
+  "selections": [
+    {
+      "candidate_id": "c1",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Tech Stack",
+      "text": "Use Next.js as the implementation framework for this Kanban POC.",
+      "source": "orchestrator"
+    }
+  ]
+}

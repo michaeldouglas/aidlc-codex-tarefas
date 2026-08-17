@@ -1,0 +1,37 @@
+{
+  "stage_slug": "code-generation",
+  "selections": [
+    {
+      "candidate_id": "c3",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Corrections",
+      "text": "Aplicar `frontend-design` e `vercel-react-best-practices` durante toda a PART 2",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c4",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Way of Working",
+      "text": "Manter o workspace local como fonte principal e usar o GitHub MCP apenas para consultas necessárias ao remoto `michaeldouglas/aidlc-codex-tarefas`, issues ou pull requests",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c6",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Tech Stack",
+      "text": "Derivar o pré-requisito de Node do requisito mais estrito entre todas as ferramentas de produção e teste, registrando-o tanto na documentação quanto em `engines.node`",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c9",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Corrections",
+      "text": "Repetir a instalação npm com certificados do sistema após falha de cadeia de confiança",
+      "source": "orchestrator"
+    }
+  ]
+}

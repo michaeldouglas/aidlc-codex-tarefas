@@ -1,0 +1,2394 @@
+{
+  "workflow_id": "2026-08-16T19:08:48Z",
+  "scope": "feature",
+  "started_at": "2026-08-16T19:08:48Z",
+  "stages": [
+    {
+      "stage_slug": "workspace-scaffold",
+      "started_at": "2026-08-16T19:08:48Z",
+      "completed_at": "2026-08-16T19:08:48Z",
+      "agent": "orchestrator",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/initialization/workspace-scaffold/memory.md",
+      "memory_entries": null,
+      "memory_breakdown": null,
+      "sensor_firings": [],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 0,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "workspace-detection",
+      "started_at": "2026-08-16T19:08:48Z",
+      "completed_at": "2026-08-16T19:08:48Z",
+      "agent": "orchestrator",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/initialization/workspace-detection/memory.md",
+      "memory_entries": null,
+      "memory_breakdown": null,
+      "sensor_firings": [],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 0,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "state-init",
+      "started_at": "2026-08-16T19:08:48Z",
+      "completed_at": "2026-08-16T19:08:48Z",
+      "agent": "orchestrator",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/initialization/state-init/memory.md",
+      "memory_entries": null,
+      "memory_breakdown": null,
+      "sensor_firings": [],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 0,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "intent-capture",
+      "started_at": "2026-08-16T19:08:48Z",
+      "completed_at": "2026-08-16T19:35:33Z",
+      "agent": "aidlc-product-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/ideation/intent-capture/memory.md",
+      "memory_entries": 4,
+      "memory_breakdown": {
+        "interpretations": 2,
+        "deviations": 0,
+        "tradeoffs": 1,
+        "open_questions": 1
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "afb507ac",
+          "result": "passed",
+          "ts": "2026-08-16T19:09:56Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "a4caa6f7",
+          "result": "passed",
+          "ts": "2026-08-16T19:09:57Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "26bd5884",
+          "result": "passed",
+          "ts": "2026-08-16T19:09:59Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "9a882d0f",
+          "result": "passed",
+          "ts": "2026-08-16T19:10:00Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "a0fcc708",
+          "result": "passed",
+          "ts": "2026-08-16T19:15:24Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "92c9a64d",
+          "result": "passed",
+          "ts": "2026-08-16T19:15:25Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "7b0050d4",
+          "result": "passed",
+          "ts": "2026-08-16T19:17:51Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "deb2e591",
+          "result": "passed",
+          "ts": "2026-08-16T19:17:52Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "9a94d62d",
+          "result": "passed",
+          "ts": "2026-08-16T19:17:52Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "78e725ae",
+          "result": "passed",
+          "ts": "2026-08-16T19:17:53Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "c9809d35",
+          "result": "passed",
+          "ts": "2026-08-16T19:18:03Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "79f6f544",
+          "result": "passed",
+          "ts": "2026-08-16T19:18:04Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "479b860a",
+          "result": "passed",
+          "ts": "2026-08-16T19:28:59Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d5e457d8",
+          "result": "passed",
+          "ts": "2026-08-16T19:28:59Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d0c7bd76",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:00Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "86479964",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:01Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "c219f796",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:02Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "117396d1",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:03Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "3c95bead",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:12Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "74d6f69b",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:13Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "9498f59c",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:14Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "ea5f090d",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:15Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "08c243db",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:15Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "4ccdc5b0",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:16Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "5c6ad122",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:43Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b008bc9d",
+          "result": "passed",
+          "ts": "2026-08-16T19:29:44Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "4c32fc03",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:28Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "6fc96fb8",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:29Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "662ba953",
+          "result": "failed",
+          "ts": "2026-08-16T19:31:29Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/intent-capture/required-sections-662ba953.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "2951b9c9",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:30Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "ae78ec6c",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:55Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "9a25a861",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:56Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "ee65014e",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:56Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b7742638",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:57Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "233e23a3",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:57Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b6998a68",
+          "result": "passed",
+          "ts": "2026-08-16T19:31:58Z"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 3,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "market-research",
+      "started_at": "2026-08-16T19:35:33Z",
+      "completed_at": "2026-08-16T19:59:51Z",
+      "agent": "aidlc-product-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/ideation/market-research/memory.md",
+      "memory_entries": 6,
+      "memory_breakdown": {
+        "interpretations": 3,
+        "deviations": 0,
+        "tradeoffs": 2,
+        "open_questions": 1
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "a874bceb",
+          "result": "passed",
+          "ts": "2026-08-16T19:36:48Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b61c0e75",
+          "result": "failed",
+          "ts": "2026-08-16T19:36:49Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-b61c0e75.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "02de5cf4",
+          "result": "passed",
+          "ts": "2026-08-16T19:36:50Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "11507d8a",
+          "result": "failed",
+          "ts": "2026-08-16T19:36:50Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-11507d8a.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "1bb2713e",
+          "result": "passed",
+          "ts": "2026-08-16T19:50:47Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "6d61f9c0",
+          "result": "failed",
+          "ts": "2026-08-16T19:50:47Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-6d61f9c0.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "f69059c8",
+          "result": "passed",
+          "ts": "2026-08-16T19:50:48Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "64269da2",
+          "result": "failed",
+          "ts": "2026-08-16T19:50:49Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-64269da2.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "4e81ea30",
+          "result": "passed",
+          "ts": "2026-08-16T19:52:49Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "40a5a891",
+          "result": "failed",
+          "ts": "2026-08-16T19:52:50Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-40a5a891.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "5d2fba8e",
+          "result": "passed",
+          "ts": "2026-08-16T19:52:51Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "648aa450",
+          "result": "failed",
+          "ts": "2026-08-16T19:52:52Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-648aa450.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "95acd4ab",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:15Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "aa9fa5a8",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:16Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d0d4f1cc",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:17Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "64c95e57",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:17Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "4c02d8f5",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:18Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "5b9d4a05",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:19Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d20ec3d9",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:19Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "68633343",
+          "result": "failed",
+          "ts": "2026-08-16T19:57:20Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-68633343.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "88cdb0dd",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:33Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "196c63d1",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:34Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "7c62892a",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:35Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "65010491",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:35Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "fdec2bb1",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:36Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "71a44463",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:37Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "abf83fae",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:37Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d33e1c5f",
+          "result": "failed",
+          "ts": "2026-08-16T19:57:38Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-d33e1c5f.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "0c949cdf",
+          "result": "passed",
+          "ts": "2026-08-16T19:57:58Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b14791c0",
+          "result": "failed",
+          "ts": "2026-08-16T19:57:59Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-b14791c0.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "814aa44b",
+          "result": "passed",
+          "ts": "2026-08-16T19:58:33Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b8762880",
+          "result": "failed",
+          "ts": "2026-08-16T19:58:33Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-b8762880.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "67a9d10f",
+          "result": "failed",
+          "ts": "2026-08-16T19:58:34Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/required-sections-67a9d10f.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "96e4da26",
+          "result": "failed",
+          "ts": "2026-08-16T19:58:35Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-96e4da26.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "3e54cd97",
+          "result": "passed",
+          "ts": "2026-08-16T19:58:44Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "56ce6830",
+          "result": "failed",
+          "ts": "2026-08-16T19:58:44Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/market-research/upstream-coverage-56ce6830.md"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 2,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "feasibility",
+      "started_at": "2026-08-16T19:59:51Z",
+      "completed_at": "2026-08-16T21:21:11Z",
+      "agent": "aidlc-architect-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/ideation/feasibility/memory.md",
+      "memory_entries": 7,
+      "memory_breakdown": {
+        "interpretations": 4,
+        "deviations": 0,
+        "tradeoffs": 2,
+        "open_questions": 1
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "ce264ec5",
+          "result": "passed",
+          "ts": "2026-08-16T20:01:37Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "41def90f",
+          "result": "failed",
+          "ts": "2026-08-16T20:01:38Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/upstream-coverage-41def90f.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "90eada77",
+          "result": "passed",
+          "ts": "2026-08-16T20:01:39Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "0c324165",
+          "result": "failed",
+          "ts": "2026-08-16T20:01:41Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/upstream-coverage-0c324165.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "7ed55686",
+          "result": "passed",
+          "ts": "2026-08-16T20:07:18Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "aaefd3fd",
+          "result": "failed",
+          "ts": "2026-08-16T20:07:19Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/upstream-coverage-aaefd3fd.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "2cea0e19",
+          "result": "passed",
+          "ts": "2026-08-16T20:07:20Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "85e2f8ec",
+          "result": "failed",
+          "ts": "2026-08-16T20:07:21Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/upstream-coverage-85e2f8ec.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "8960ab54",
+          "result": "passed",
+          "ts": "2026-08-16T20:22:00Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "4170a2a9",
+          "result": "failed",
+          "ts": "2026-08-16T20:22:01Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/upstream-coverage-4170a2a9.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "396cd5e6",
+          "result": "passed",
+          "ts": "2026-08-16T20:22:02Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b81f1064",
+          "result": "failed",
+          "ts": "2026-08-16T20:22:02Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/upstream-coverage-b81f1064.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "22afaf07",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:08Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "6ab0e960",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:08Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "e6a2e37c",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:10Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "5c2b01fc",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:10Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "4322f477",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:11Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b501c732",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:12Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "2f9b4bbc",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:13Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "5fc51665",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:14Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "c50cb81a",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:15Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "554b1b9a",
+          "result": "failed",
+          "ts": "2026-08-16T20:24:16Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/upstream-coverage-554b1b9a.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "b6b8d348",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:26Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "f3488b02",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:27Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "0266e5b2",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:28Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "0de98e1c",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:29Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "3106ed78",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:30Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "00adb7e5",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:30Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "c0f93bb6",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:31Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "e1e8c28c",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:32Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "b6a61a36",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:46Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "054ec443",
+          "result": "passed",
+          "ts": "2026-08-16T20:24:46Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "f8ae6d69",
+          "result": "passed",
+          "ts": "2026-08-16T20:47:20Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "4934c1e2",
+          "result": "passed",
+          "ts": "2026-08-16T20:47:20Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "5266da12",
+          "result": "failed",
+          "ts": "2026-08-16T20:47:22Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/required-sections-5266da12.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "188b2cf4",
+          "result": "failed",
+          "ts": "2026-08-16T20:47:23Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/feasibility/upstream-coverage-188b2cf4.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "9da63a1e",
+          "result": "passed",
+          "ts": "2026-08-16T20:47:34Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "bb376711",
+          "result": "passed",
+          "ts": "2026-08-16T20:47:34Z"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 2,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "scope-definition",
+      "started_at": "2026-08-16T21:21:11Z",
+      "completed_at": "2026-08-16T21:35:38Z",
+      "agent": "aidlc-product-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/ideation/scope-definition/memory.md",
+      "memory_entries": 5,
+      "memory_breakdown": {
+        "interpretations": 2,
+        "deviations": 0,
+        "tradeoffs": 2,
+        "open_questions": 1
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "6d0dd56e",
+          "result": "passed",
+          "ts": "2026-08-16T21:22:12Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "bb456765",
+          "result": "failed",
+          "ts": "2026-08-16T21:22:13Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/scope-definition/upstream-coverage-bb456765.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "00473e10",
+          "result": "passed",
+          "ts": "2026-08-16T21:22:13Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "bfb38e52",
+          "result": "passed",
+          "ts": "2026-08-16T21:22:14Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "bce0a1f9",
+          "result": "passed",
+          "ts": "2026-08-16T21:24:03Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "fea44718",
+          "result": "passed",
+          "ts": "2026-08-16T21:24:04Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "36fba468",
+          "result": "passed",
+          "ts": "2026-08-16T21:24:05Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "bbe20dfc",
+          "result": "failed",
+          "ts": "2026-08-16T21:24:06Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/scope-definition/upstream-coverage-bbe20dfc.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "cb5a90d3",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:33Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "6ad1ac84",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:34Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d304d6a1",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:34Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "95bd859c",
+          "result": "failed",
+          "ts": "2026-08-16T21:31:35Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/scope-definition/upstream-coverage-95bd859c.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "2af4726b",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:36Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "2e874ce3",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:37Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "8d868b5b",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:39Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "f711500e",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:40Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "50f943e5",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:50Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "8161e0bf",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:51Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "aae1ca14",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:52Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "8f6f9a2d",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:53Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "a00693e5",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:54Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b5d12aac",
+          "result": "passed",
+          "ts": "2026-08-16T21:31:54Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "e3fbf2c3",
+          "result": "passed",
+          "ts": "2026-08-16T21:32:07Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "c4e3e22a",
+          "result": "passed",
+          "ts": "2026-08-16T21:32:07Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "ddf215e6",
+          "result": "passed",
+          "ts": "2026-08-16T21:32:54Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "e9284446",
+          "result": "passed",
+          "ts": "2026-08-16T21:32:54Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "5a2acc57",
+          "result": "failed",
+          "ts": "2026-08-16T21:32:56Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/scope-definition/required-sections-5a2acc57.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "49c10251",
+          "result": "failed",
+          "ts": "2026-08-16T21:32:56Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/scope-definition/upstream-coverage-49c10251.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "107fa47d",
+          "result": "passed",
+          "ts": "2026-08-16T21:34:14Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "dce91216",
+          "result": "passed",
+          "ts": "2026-08-16T21:34:17Z"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 1,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "team-formation",
+      "started_at": "2026-08-16T21:35:38Z",
+      "completed_at": "2026-08-16T22:59:04Z",
+      "agent": "aidlc-delivery-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/ideation/team-formation/memory.md",
+      "memory_entries": 6,
+      "memory_breakdown": {
+        "interpretations": 2,
+        "deviations": 1,
+        "tradeoffs": 2,
+        "open_questions": 1
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "d63b4243",
+          "result": "passed",
+          "ts": "2026-08-16T21:37:43Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "362148cb",
+          "result": "passed",
+          "ts": "2026-08-16T21:37:44Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "b07c1a0f",
+          "result": "passed",
+          "ts": "2026-08-16T21:37:45Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "5268f414",
+          "result": "failed",
+          "ts": "2026-08-16T21:37:45Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/team-formation/upstream-coverage-5268f414.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "6b9bb423",
+          "result": "passed",
+          "ts": "2026-08-16T21:41:15Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "75674507",
+          "result": "passed",
+          "ts": "2026-08-16T21:41:16Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "cfdf93d1",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:17Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "05613aef",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:18Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "cf888583",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:18Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "06b33496",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:19Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "a1dd0f94",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:20Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d27f585d",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:20Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "29c0a439",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:21Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "ec30419b",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:22Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "8df71104",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:23Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "8356dda1",
+          "result": "failed",
+          "ts": "2026-08-16T21:50:23Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/team-formation/upstream-coverage-8356dda1.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "5fca0f73",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:41Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "75f01a6f",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:44Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "1ee0d613",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:46Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "064ecba5",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:49Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "cd2fc33c",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:51Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "916e9af9",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:53Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "60dcc7b4",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:56Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d9d91b96",
+          "result": "passed",
+          "ts": "2026-08-16T21:50:58Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "b2ba1e43",
+          "result": "passed",
+          "ts": "2026-08-16T21:51:21Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "2d73ef3a",
+          "result": "passed",
+          "ts": "2026-08-16T21:51:21Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "806664cd",
+          "result": "passed",
+          "ts": "2026-08-16T21:52:00Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "90711103",
+          "result": "passed",
+          "ts": "2026-08-16T21:52:01Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "c9f1002a",
+          "result": "failed",
+          "ts": "2026-08-16T21:52:01Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/team-formation/required-sections-c9f1002a.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "0bc4f81d",
+          "result": "failed",
+          "ts": "2026-08-16T21:52:02Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/team-formation/upstream-coverage-0bc4f81d.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "60fa49b7",
+          "result": "passed",
+          "ts": "2026-08-16T21:52:18Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "8198bd41",
+          "result": "passed",
+          "ts": "2026-08-16T21:52:21Z"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 2,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "reverse-engineering",
+      "started_at": "2026-08-16T22:59:04Z",
+      "completed_at": "2026-08-16T23:37:18Z",
+      "agent": "aidlc-developer-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/inception/reverse-engineering/memory.md",
+      "memory_entries": 8,
+      "memory_breakdown": {
+        "interpretations": 2,
+        "deviations": 2,
+        "tradeoffs": 2,
+        "open_questions": 2
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "5ceb58db",
+          "result": "passed",
+          "ts": "2026-08-16T23:00:51Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "bfdaf8c0",
+          "result": "passed",
+          "ts": "2026-08-16T23:00:53Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "39b4c429",
+          "result": "passed",
+          "ts": "2026-08-16T23:01:21Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "e283800e",
+          "result": "passed",
+          "ts": "2026-08-16T23:01:23Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "e693d5e0",
+          "result": "passed",
+          "ts": "2026-08-16T23:25:29Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "3a7c608b",
+          "result": "passed",
+          "ts": "2026-08-16T23:25:29Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "571e36b0",
+          "result": "failed",
+          "ts": "2026-08-16T23:30:24Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/reverse-engineering/required-sections-571e36b0.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "2f83c11c",
+          "result": "passed",
+          "ts": "2026-08-16T23:30:24Z"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 2,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "requirements-analysis",
+      "started_at": "2026-08-16T23:37:18Z",
+      "completed_at": "2026-08-17T00:13:51Z",
+      "agent": "aidlc-product-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/inception/requirements-analysis/memory.md",
+      "memory_entries": 14,
+      "memory_breakdown": {
+        "interpretations": 4,
+        "deviations": 1,
+        "tradeoffs": 6,
+        "open_questions": 3
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "e994e973",
+          "result": "passed",
+          "ts": "2026-08-16T23:40:02Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "c74d5059",
+          "result": "passed",
+          "ts": "2026-08-16T23:40:03Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "270b5a7b",
+          "result": "passed",
+          "ts": "2026-08-16T23:40:04Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "ff192719",
+          "result": "failed",
+          "ts": "2026-08-16T23:40:05Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/requirements-analysis/upstream-coverage-ff192719.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "6e3e1876",
+          "result": "passed",
+          "ts": "2026-08-16T23:55:26Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "9cfb0d72",
+          "result": "passed",
+          "ts": "2026-08-16T23:55:27Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "4804da0f",
+          "result": "passed",
+          "ts": "2026-08-16T23:56:42Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "496270c3",
+          "result": "passed",
+          "ts": "2026-08-16T23:56:43Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "1282b094",
+          "result": "passed",
+          "ts": "2026-08-16T23:58:42Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "bbd74d10",
+          "result": "passed",
+          "ts": "2026-08-16T23:58:43Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "1491fb4d",
+          "result": "passed",
+          "ts": "2026-08-16T23:59:02Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "4989d5dd",
+          "result": "failed",
+          "ts": "2026-08-16T23:59:03Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/requirements-analysis/upstream-coverage-4989d5dd.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d26d64df",
+          "result": "passed",
+          "ts": "2026-08-17T00:01:15Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d3c5db0f",
+          "result": "passed",
+          "ts": "2026-08-17T00:01:16Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "ed4f9205",
+          "result": "passed",
+          "ts": "2026-08-17T00:01:32Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "32507664",
+          "result": "passed",
+          "ts": "2026-08-17T00:01:33Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "3a188023",
+          "result": "passed",
+          "ts": "2026-08-17T00:01:54Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "90441ea5",
+          "result": "passed",
+          "ts": "2026-08-17T00:01:55Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "6e1ca4ca",
+          "result": "passed",
+          "ts": "2026-08-17T00:02:11Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "ba143af7",
+          "result": "passed",
+          "ts": "2026-08-17T00:02:11Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "34ecaffc",
+          "result": "passed",
+          "ts": "2026-08-17T00:02:49Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "9d408050",
+          "result": "passed",
+          "ts": "2026-08-17T00:02:49Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "3748661c",
+          "result": "passed",
+          "ts": "2026-08-17T00:03:15Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "ef03b0eb",
+          "result": "failed",
+          "ts": "2026-08-17T00:03:16Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/requirements-analysis/upstream-coverage-ef03b0eb.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d9addc6d",
+          "result": "passed",
+          "ts": "2026-08-17T00:05:06Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "c3f13327",
+          "result": "passed",
+          "ts": "2026-08-17T00:05:06Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "70123cf0",
+          "result": "passed",
+          "ts": "2026-08-17T00:05:19Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "cfbdd0c1",
+          "result": "failed",
+          "ts": "2026-08-17T00:05:21Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/requirements-analysis/upstream-coverage-cfbdd0c1.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "24d7d4ae",
+          "result": "passed",
+          "ts": "2026-08-17T00:05:34Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "0c0b4cd4",
+          "result": "passed",
+          "ts": "2026-08-17T00:05:34Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "11da80b4",
+          "result": "passed",
+          "ts": "2026-08-17T00:05:34Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "9ae99ebc",
+          "result": "passed",
+          "ts": "2026-08-17T00:05:35Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "0e82e5fc",
+          "result": "failed",
+          "ts": "2026-08-17T00:11:12Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/requirements-analysis/required-sections-0e82e5fc.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "c7ea08bd",
+          "result": "failed",
+          "ts": "2026-08-17T00:11:13Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/requirements-analysis/upstream-coverage-c7ea08bd.md"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 5,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "application-design",
+      "started_at": "2026-08-17T00:13:51Z",
+      "completed_at": "2026-08-17T00:51:38Z",
+      "agent": "aidlc-architect-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/inception/application-design/memory.md",
+      "memory_entries": 14,
+      "memory_breakdown": {
+        "interpretations": 5,
+        "deviations": 1,
+        "tradeoffs": 5,
+        "open_questions": 3
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "6f4565f3",
+          "result": "passed",
+          "ts": "2026-08-17T00:15:57Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "5d2c4668",
+          "result": "passed",
+          "ts": "2026-08-17T00:15:58Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "09eba534",
+          "result": "passed",
+          "ts": "2026-08-17T00:15:58Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "dc5bedf5",
+          "result": "failed",
+          "ts": "2026-08-17T00:15:59Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-dc5bedf5.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "8b5b2292",
+          "result": "passed",
+          "ts": "2026-08-17T00:18:42Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "7a828dbd",
+          "result": "passed",
+          "ts": "2026-08-17T00:18:42Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "0bd2320a",
+          "result": "passed",
+          "ts": "2026-08-17T00:20:10Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "78b96d98",
+          "result": "passed",
+          "ts": "2026-08-17T00:20:10Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "2e693dac",
+          "result": "passed",
+          "ts": "2026-08-17T00:22:37Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "50a306e9",
+          "result": "passed",
+          "ts": "2026-08-17T00:22:38Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "b04b6362",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:55Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "6eb7aa33",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:55Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "a0711e4d",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:56Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "37a6eac6",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:56Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "90dc0d8f",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:57Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b3af8778",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:58Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "14e024df",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:58Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "668c6526",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:59Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "171d90d4",
+          "result": "passed",
+          "ts": "2026-08-17T00:26:59Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "0e6b9550",
+          "result": "failed",
+          "ts": "2026-08-17T00:27:00Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-0e6b9550.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "762e3e15",
+          "result": "passed",
+          "ts": "2026-08-17T00:27:20Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d2be27e9",
+          "result": "failed",
+          "ts": "2026-08-17T00:27:21Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-d2be27e9.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "2e5e16b2",
+          "result": "passed",
+          "ts": "2026-08-17T00:33:33Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "e6988098",
+          "result": "passed",
+          "ts": "2026-08-17T00:33:34Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "ca0e6b54",
+          "result": "passed",
+          "ts": "2026-08-17T00:34:20Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "57ef1672",
+          "result": "passed",
+          "ts": "2026-08-17T00:34:21Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "e208abb1",
+          "result": "passed",
+          "ts": "2026-08-17T00:34:51Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "91931d9f",
+          "result": "passed",
+          "ts": "2026-08-17T00:34:51Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "2d729c96",
+          "result": "passed",
+          "ts": "2026-08-17T00:35:25Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b9ad5ead",
+          "result": "passed",
+          "ts": "2026-08-17T00:35:26Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "6978bb3f",
+          "result": "passed",
+          "ts": "2026-08-17T00:36:16Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "83d3c476",
+          "result": "passed",
+          "ts": "2026-08-17T00:36:17Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "1fe3ff26",
+          "result": "passed",
+          "ts": "2026-08-17T00:36:28Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "be8d5e41",
+          "result": "passed",
+          "ts": "2026-08-17T00:36:28Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "c88f0199",
+          "result": "passed",
+          "ts": "2026-08-17T00:36:51Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "adfefca3",
+          "result": "passed",
+          "ts": "2026-08-17T00:36:51Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "df5323ad",
+          "result": "passed",
+          "ts": "2026-08-17T00:36:58Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d06b2dad",
+          "result": "passed",
+          "ts": "2026-08-17T00:36:59Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "5d12131e",
+          "result": "passed",
+          "ts": "2026-08-17T00:37:22Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b6642300",
+          "result": "failed",
+          "ts": "2026-08-17T00:37:22Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-b6642300.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "cb48c801",
+          "result": "passed",
+          "ts": "2026-08-17T00:37:53Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "78251203",
+          "result": "failed",
+          "ts": "2026-08-17T00:37:54Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-78251203.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "4239bc76",
+          "result": "passed",
+          "ts": "2026-08-17T00:38:25Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "bc2e3f3a",
+          "result": "failed",
+          "ts": "2026-08-17T00:38:27Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-bc2e3f3a.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "4ace6984",
+          "result": "passed",
+          "ts": "2026-08-17T00:38:37Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "c4e1782c",
+          "result": "passed",
+          "ts": "2026-08-17T00:38:38Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "78c7428e",
+          "result": "passed",
+          "ts": "2026-08-17T00:38:59Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "ed91b9cf",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:02Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d2bb3a12",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:21Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "031b7fc2",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:21Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "fc45ece0",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:43Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "6d577420",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:44Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "3bc7a798",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:49Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "38ab755f",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:49Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "619749ec",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:51Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "50051c62",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:52Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "86cfee2d",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:53Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "33a5af9f",
+          "result": "passed",
+          "ts": "2026-08-17T00:39:54Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "37ebe6c3",
+          "result": "passed",
+          "ts": "2026-08-17T00:40:09Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "7d21e8da",
+          "result": "failed",
+          "ts": "2026-08-17T00:40:11Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-7d21e8da.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "7014d833",
+          "result": "passed",
+          "ts": "2026-08-17T00:40:24Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "e68491bb",
+          "result": "passed",
+          "ts": "2026-08-17T00:40:25Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "c727720e",
+          "result": "passed",
+          "ts": "2026-08-17T00:42:55Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "4221e28b",
+          "result": "passed",
+          "ts": "2026-08-17T00:42:56Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "cff5a2f5",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:20Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "c7a51161",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:21Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "9fa350a0",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:29Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "1c6e2a00",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:30Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "4624f669",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:43Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "14608a48",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:43Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "66a2f5d7",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:44Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "00f8c03b",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:45Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "5d03db28",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:46Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b591c058",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:47Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "38696f1e",
+          "result": "passed",
+          "ts": "2026-08-17T00:43:58Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "c8d3e438",
+          "result": "failed",
+          "ts": "2026-08-17T00:43:59Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-c8d3e438.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "442479ef",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:10Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d59bb38a",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:11Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "5bb47257",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:11Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "965609a0",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:12Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "82d7f03b",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:12Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "77903a26",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:13Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "787abe17",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:13Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "44965975",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:14Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "2b15b575",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:14Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "449ef72c",
+          "result": "passed",
+          "ts": "2026-08-17T00:44:15Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "75f06e3d",
+          "result": "failed",
+          "ts": "2026-08-17T00:49:19Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/required-sections-75f06e3d.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "9277de4c",
+          "result": "failed",
+          "ts": "2026-08-17T00:49:19Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/application-design/upstream-coverage-9277de4c.md"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 6,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "units-generation",
+      "started_at": "2026-08-17T00:51:38Z",
+      "completed_at": "2026-08-17T01:07:43Z",
+      "agent": "aidlc-architect-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/inception/units-generation/memory.md",
+      "memory_entries": 6,
+      "memory_breakdown": {
+        "interpretations": 2,
+        "deviations": 1,
+        "tradeoffs": 2,
+        "open_questions": 1
+      },
+      "sensor_firings": [
+        {
+          "id": "required-sections",
+          "fire_id": "a32811e2",
+          "result": "passed",
+          "ts": "2026-08-17T00:54:11Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "58720ac4",
+          "result": "failed",
+          "ts": "2026-08-17T00:54:12Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/units-generation/upstream-coverage-58720ac4.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "554242c0",
+          "result": "passed",
+          "ts": "2026-08-17T00:54:13Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "d2124d6a",
+          "result": "failed",
+          "ts": "2026-08-17T00:54:14Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/units-generation/upstream-coverage-d2124d6a.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "569b4ba8",
+          "result": "passed",
+          "ts": "2026-08-17T00:55:44Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "ae6a4cbf",
+          "result": "failed",
+          "ts": "2026-08-17T00:55:45Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/units-generation/upstream-coverage-ae6a4cbf.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "06a9ecb8",
+          "result": "passed",
+          "ts": "2026-08-17T00:56:45Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "a90fd138",
+          "result": "failed",
+          "ts": "2026-08-17T00:56:45Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/units-generation/upstream-coverage-a90fd138.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "148d136c",
+          "result": "passed",
+          "ts": "2026-08-17T00:56:46Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "2794f3f7",
+          "result": "failed",
+          "ts": "2026-08-17T00:56:47Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/units-generation/upstream-coverage-2794f3f7.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "7b8a388a",
+          "result": "passed",
+          "ts": "2026-08-17T00:58:32Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "0de99591",
+          "result": "passed",
+          "ts": "2026-08-17T00:58:33Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "9c8dc307",
+          "result": "passed",
+          "ts": "2026-08-17T00:58:34Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "b5b0568e",
+          "result": "passed",
+          "ts": "2026-08-17T00:58:34Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "1b4ba82a",
+          "result": "passed",
+          "ts": "2026-08-17T00:58:36Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "cef48f84",
+          "result": "passed",
+          "ts": "2026-08-17T00:58:37Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "145302e2",
+          "result": "passed",
+          "ts": "2026-08-17T00:59:15Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "127feefc",
+          "result": "passed",
+          "ts": "2026-08-17T00:59:15Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d0784adf",
+          "result": "passed",
+          "ts": "2026-08-17T00:59:15Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "09990e86",
+          "result": "passed",
+          "ts": "2026-08-17T00:59:16Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "e5190069",
+          "result": "passed",
+          "ts": "2026-08-17T00:59:16Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "47cd71c2",
+          "result": "passed",
+          "ts": "2026-08-17T00:59:19Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "89bca5c6",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:31Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "933cb004",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:31Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "88a5eb05",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:32Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "7dfb7f3c",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:33Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "a1d98b6c",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:34Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "048cb69b",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:34Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "65657767",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:35Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "ae38429f",
+          "result": "failed",
+          "ts": "2026-08-17T01:03:36Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/units-generation/upstream-coverage-ae38429f.md"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "b7bbf014",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:47Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "d6c920db",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:47Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "f1fad886",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:47Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "a1cc1475",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:47Z"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "c382c683",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:47Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "3f1abc8b",
+          "result": "passed",
+          "ts": "2026-08-17T01:03:49Z"
+        },
+        {
+          "id": "required-sections",
+          "fire_id": "29f7950d",
+          "result": "failed",
+          "ts": "2026-08-17T01:06:20Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/units-generation/required-sections-29f7950d.md"
+        },
+        {
+          "id": "upstream-coverage",
+          "fire_id": "24e96da3",
+          "result": "failed",
+          "ts": "2026-08-17T01:06:22Z",
+          "detail_path": "aidlc/spaces/default/intents/260816-github-publication/.aidlc-sensors/units-generation/upstream-coverage-24e96da3.md"
+        }
+      ],
+      "outcome": "approved",
+      "learnings_captured": {
+        "from_orchestrator": 4,
+        "from_user_addition": 0
+      }
+    },
+    {
+      "stage_slug": "functional-design",
+      "started_at": "2026-08-17T01:07:43Z",
+      "completed_at": null,
+      "agent": "aidlc-architect-agent",
+      "memory_path": "aidlc/spaces/default/intents/260816-github-publication/construction/functional-design/memory.md",
+      "memory_entries": null,
+      "memory_breakdown": null,
+      "sensor_firings": [],
+      "outcome": "pending",
+      "learnings_captured": null
+    }
+  ],
+  "bolt_dag": {
+    "units": [
+      {
+        "name": "publication-core",
+        "depends_on": [],
+        "kind": "library"
+      },
+      {
+        "name": "git-publication-adapter",
+        "depends_on": [
+          "publication-core"
+        ],
+        "kind": "library"
+      },
+      {
+        "name": "codex-github-mcp-bridge",
+        "depends_on": [
+          "publication-core"
+        ],
+        "kind": "library"
+      },
+      {
+        "name": "workflow-publication-integration",
+        "depends_on": [
+          "publication-core",
+          "git-publication-adapter",
+          "codex-github-mcp-bridge"
+        ],
+        "kind": "library"
+      }
+    ],
+    "batches": [
+      [
+        "publication-core"
+      ],
+      [
+        "codex-github-mcp-bridge",
+        "git-publication-adapter"
+      ],
+      [
+        "workflow-publication-integration"
+      ]
+    ]
+  }
+}

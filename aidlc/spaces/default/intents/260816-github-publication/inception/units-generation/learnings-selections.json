@@ -1,0 +1,37 @@
+{
+  "stage_slug": "units-generation",
+  "selections": [
+    {
+      "candidate_id": "c1",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Way of Working",
+      "text": "Quando User Stories for pulado por composição aprovada, mapear os requisitos diretamente às unidades e não inventar identificadores de histórias.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c2",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Integrar callbacks PostToolUse do MCP por inversão de dependência: publication-core possui a porta neutra, C-02 a implementa e a raiz de composição a injeta em C-06; a mutação de checkpoints permanece em C-02.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c4",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Way of Working",
+      "text": "Para esta publicação obrigatória, usar quatro unidades coesas que preservem contratos compartilhados e fronteiras de efeitos colaterais sem fragmentação por componente.",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c5",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Deployment",
+      "text": "Manter C-02 e C-06 em unidades separadas por uma porta pertencente ao núcleo, preservando o DAG acíclico e o paralelismo do adapter MCP.",
+      "source": "orchestrator"
+    }
+  ]
+}

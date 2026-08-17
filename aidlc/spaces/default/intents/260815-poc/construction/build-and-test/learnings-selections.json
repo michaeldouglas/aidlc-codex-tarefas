@@ -1,0 +1,45 @@
+{
+  "stage_slug": "build-and-test",
+  "selections": [
+    {
+      "candidate_id": "c1",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Testing Posture",
+      "text": "Tratar a validação Chromium de FR-003 a FR-006 como requisito do estágio, apesar da estratégia Minimal",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c3",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Testing Posture",
+      "text": "Combinar a confirmação do usuário com evidência observável do Codex In-app Browser para validar movimentos, unicidade dos cartões e drop inválido",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c5",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Corrections",
+      "text": "Permitir encerramento sem a versão exata do navegador quando a interface aprovada não a expõe, mantendo a limitação documentada",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c6",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Testing Posture",
+      "text": "Manter somente instruções unitárias dedicadas quando integração, performance e segurança não tiverem fronteiras ou NFRs aplicáveis",
+      "source": "orchestrator"
+    },
+    {
+      "candidate_id": "c7",
+      "type": "learning",
+      "scope": "project",
+      "heading": "Testing Posture",
+      "text": "Usar eventos de mouse documentados do navegador embutido para verificar drop inválido quando o arraste de alto nível não acionar HTML5 Drag and Drop",
+      "source": "orchestrator"
+    }
+  ]
+}

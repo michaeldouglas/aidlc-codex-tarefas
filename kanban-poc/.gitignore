@@ -1,0 +1,9 @@
+node_modules/
+.next/
+coverage/
+aidlc/
+*.tsbuildinfo
+AGENTS.md
+CLAUDE.md
+.next-dev.*.log
+npm-debug.log*
